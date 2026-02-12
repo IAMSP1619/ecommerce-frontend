@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import { addProduct, updateProduct } from "../api/productApi";
+import { addProduct, updateProduct } from "../api/ProductApi";
 
 export default function AddProduct({ refresh, editingProduct, clearEdit }) {
   const [product, setProduct] = useState({
@@ -93,3 +93,5 @@ export default function AddProduct({ refresh, editingProduct, clearEdit }) {
     </div>
   );
 }
+
+
